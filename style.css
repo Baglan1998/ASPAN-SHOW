@@ -39,7 +39,27 @@ video{width:100%;display:block;aspect-ratio:16/9;border-radius:14px;background:#
 .detail a{background:var(--blue);color:white;margin-top:14px;min-height:48px;border-radius:14px;font-weight:600}
 footer{border-top:1px solid #d9e6f6;margin:32px 0;flex-wrap:wrap;gap:14px;color:#536983;font-size:13px}
 footer .brand{color:var(--ink)}
-footer a{gap:6px;font-size:15px;font-weight:600;min-height:48px}
+footer a{
+  width:100%;
+  min-height:50px;
+  padding:12px 24px;
+  gap:9px;
+  font-size:16px;
+  font-weight:600;
+  color:#fff;
+  background:linear-gradient(115deg,#2563EB,#38BDF8);
+  border-radius:16px;
+  box-shadow:0 6px 16px rgba(37,140,235,.22);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+footer a:focus-visible{outline:3px solid #2563EB;outline-offset:4px}
+@media(hover:hover){
+  footer a:hover{transform:translateY(-2px);box-shadow:0 9px 21px rgba(37,140,235,.32)}
+}
+footer a:active{transform:scale(.98);box-shadow:0 3px 8px rgba(37,140,235,.2)}
+@media(prefers-reduced-motion:reduce){
+  footer a,footer a:hover,footer a:active{transition:none;transform:none}
+}
 
 small{font-size:13px}
 #flakes em{position:absolute;top:-12px;background:white;border-radius:100%;animation:fall linear infinite}
@@ -74,6 +94,7 @@ article button strong,.detail>*{min-width:0;overflow-wrap:anywhere}
 .media a{margin-top:12px}
 .media .empty{background:#f0f7ff;border-radius:14px;text-align:center;padding:18px;color:#37577b;margin:0}
 @media(min-width:740px){
+footer a{width:auto}
 footer small{flex-basis:auto}
 .detail .summary p{margin:10px 0}
 }
